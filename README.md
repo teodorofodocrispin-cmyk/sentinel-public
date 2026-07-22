@@ -50,9 +50,11 @@ claude mcp add sentinel --url https://sentinel-agent.dev/mcp
 
 ### MCP Protocol
 
-- **Transport:** HTTP (JSON-RPC 2.0)
-- **Manifest:** `mcp_server.py`
+- **Transport:** stdio / streamable-http (real FastMCP SDK, `mcp` 1.26+)
+- **Manifest:** `mcp_server.py` (FastMCP, `@mcp.tool()`)
 - **Payment:** x402 micropayments on Base
+- This `sentinel-public` repo is the **public MCP interface**; the tool
+  delegates execution to the live endpoint at `https://sentinel-agent.dev/mcp`.
 
 * * *
 
