@@ -1,6 +1,6 @@
-# SENTINEL — Agent-Level Transaction Safety Oracle
+# Check if a smart contract is a honeypot and a transaction is safe to sign, before an AI agent pays (SENTINEL)
 
-> **M2M-native. x402 payments. Zero accounts. Zero API keys. Pre-execution safety for autonomous agents.**
+> **Verify counterparty trust and transaction safety for autonomous AI agents, before money moves. M2M-native, x402 payments, zero accounts, zero API keys.**
 
 > **Endpoint:** `https://sentinel-agent.dev` | **Version:** 1.0.0
 
@@ -10,7 +10,7 @@ This repo contains the **public interface, MCP server definitions, and developer
 
 ## What SENTINEL Is
 
-SENTINEL is a **pre-execution transaction safety oracle** for autonomous AI agents. Before an agent signs a blockchain transaction, it calls SENTINEL and receives a **SAFE / UNSAFE / UNKNOWN** verdict plus a standardized **SENTINEL Score (AAA–D)** and a signed receipt. Pure M2M — no human in the loop.
+SENTINEL checks two things an autonomous AI agent needs to know before it moves money: **is this specific transaction safe to sign** (contract-level risk: honeypots, hidden owner/mint functions, proxy patterns), and **is this counterparty trustworthy** (behavioral track record). Before an agent signs a blockchain transaction, it calls SENTINEL and receives a **SAFE / UNSAFE / UNKNOWN** verdict plus a standardized **SENTINEL Score (AAA–D)** and a signed receipt. Pure M2M — no human in the loop.
 
 - **Stack:** FastAPI + Supabase + Render (proven in production with the M2M model family)
 - **Payment:** x402 v2, CAIP-2 compliant (`eip155:8453` + Solana)
